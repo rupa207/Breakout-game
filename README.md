@@ -1,2 +1,1 @@
-# Breakout-Game
-Python 
+# Breakout-game
